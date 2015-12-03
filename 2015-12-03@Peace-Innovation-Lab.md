@@ -9,7 +9,7 @@ Moritz
 
 ## Discussion with Oli
 
-* Oli is a member of nerds4refugees and helps organize the migration hub, he also has many contacts
+* Oli is a member of [nerds4refugees](https://www.facebook.com/nerds4refugees) and helps to organize the migration hub, he also has many contacts
 * he once started to tackle the problem of collecting the existing solutions out there
 * he since abandoned that task but still has many leftover lists that he will provide us with, for example, <https://docs.google.com/spreadsheets/d/1RXYlXqX29OscU1oLSZZEyiF4ZaVDvS3g1z2jUF9spuQ/edit#gid=241396611&vpid=A2> and <https://docs.google.com/spreadsheets/d/1jbWZl88Zg-7HW_XKnUuEm9-U6k_XFq1KYqUm5pE2_eQ/edit#gid=2120537638&vpid=A2>
 * the nerds4refugees tried to organize this in [a public trello project](https://trello.com/b/vyFHEqhz/nerds4refugees)
@@ -26,3 +26,10 @@ Moritz
 * basically he wants to implement a flexible, extensible, secure software system that is adaptable based on the underlying data model
 * this could be a huge cornerstone of the social app platform, however, also needs a lot of development time
 * his general mindset aligns very well with ours and that of the refugee hackathon team, he wants to build open source software but paid licenses for business, he wants empowerment and sustainability, and he wants to conduct interviews and research like [Rahman Satti](http://www.jugendkulturen.de/details/co-design-workshop-27.html) has done
+
+## Take Home Messages
+
+* we have even more data
+* the Sahana template for organizations could be useful for our database structure
+* we need to start thinking about an online presence quickly
+* we need someone who does (mainly) partner mapping, management, and communication and who can keep track of events in the various communication channels
