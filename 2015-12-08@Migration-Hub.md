@@ -11,7 +11,7 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
     - auditing (sustainability ...)
 - Another refugee hackathon is planned
 - today's meeting for bringing together people who could be directly connected to such network/organization
-- Concept of migration hub by Monis
+- Concept of Integration hub by Monis
     - integration in both ways: refugees to integrate into German society, for Germans to be integrated in/to get to know foreign communities
     - "integration" as a word still needs to be discussed
     - strategy searched for connecting the different communities (to share different cultural background)
@@ -35,5 +35,22 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
 - metabrain introduces its open project database that will provide project overview
 - groups need to be found very soon
 - mission statement needs to be found
+- concept: communication group will interview the different groups -> collecting the concept of each group
+- policies on collaboration will be needed (how to deal with disagreement ...), external support for this
 
+- Conny (Integration hub, wefugees)
+    - wefugee is a community for refugees where questions can be asked
 
+- a lot of people want to do good, but don't know where to get the information
+- not like a franchise, but gather 
+
+- people need to be employed and get money for what they are doing to professionalize
+- co-working space where people work, there things get done
+- connecting online and offline
+- transnational approach is needed
+- knowledge transfer internationally
+
+- Samir: 
+    - "help seeker" instead of "refugees"
+    - missing understanding for a system of foster innovation in the sector
+    - multi-purpose platform
