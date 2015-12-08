@@ -29,6 +29,7 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
     - open source, free platform where projects can present their apps
     - single sign-on
     - long-term vision
+- Open Berlin for trying to organize housing (build houses)
 
 ## Organization Setup
 - different working groups
@@ -67,3 +68,5 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
 - focus on open source
 
 - meetings every Tuesday
+
+- working name: social collective
