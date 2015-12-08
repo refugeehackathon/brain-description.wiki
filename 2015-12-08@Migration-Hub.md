@@ -54,3 +54,15 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
     - "help seeker" instead of "refugees"
     - missing understanding for a system of foster innovation in the sector
     - multi-purpose platform
+    - idea still to central, should be more de-centralized
+- Steffen: we do not want to act centralized
+
+- goal for this evening: how can we take the next steps in order to start following the vision
+- find embassadors for the project
+
+- communication: slack? Trello for document sharing
+
+- Ulrike talked about our search for a project management tool
+- focus on open source
+
+- meetings every Tuesday
