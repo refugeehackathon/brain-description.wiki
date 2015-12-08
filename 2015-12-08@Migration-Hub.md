@@ -25,5 +25,9 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
 - Katharina (Migration Hub) has background in venture capital/funding
     - how we get our funding
     - train people how to get funding
+- App Platform
+    - open source, free platform where projects can present their apps
+    - single sign-on
+    - long-term vision
 
 
