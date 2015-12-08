@@ -33,5 +33,7 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
 ## Organization Setup
 - different working groups
 - metabrain introduces its open project database that will provide project overview
+- groups need to be found very soon
+- mission statement needs to be found
 
 
