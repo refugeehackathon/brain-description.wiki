@@ -1,4 +1,5 @@
 Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz from Metabrain
+Minute written down by Ulrike
 
 ### Meeting of different meta-initiatives
 
