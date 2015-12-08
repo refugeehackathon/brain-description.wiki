@@ -60,7 +60,8 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
 - goal for this evening: how can we take the next steps in order to start following the vision
 - find embassadors for the project
 
-- communication: slack? Trello for document sharing
+- communication: slack? (there will be a herokuapp-link)
+- Trello for document sharing
 
 - Ulrike talked about our search for a project management tool
 - focus on open source
