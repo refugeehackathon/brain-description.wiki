@@ -30,4 +30,8 @@ Attendees: lots of people, Migration hub, Refugee Hackathon, Ulrike + Moritz fro
     - single sign-on
     - long-term vision
 
+## Organization Setup
+- different working groups
+- metabrain introduces its open project database
+
 
