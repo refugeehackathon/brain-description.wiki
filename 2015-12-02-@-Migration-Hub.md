@@ -12,3 +12,4 @@ Should we provide our own frontend? Or should we focus on content and an excelle
 
 * A database with a well designed input/update form is just as worthwhile as an extremely visible website.
 * Maybe we should focus on that and on cooperation/exchange of information.
+* How can we focus efforts? info-compass.eu, socialprohub.org.
