@@ -29,3 +29,7 @@ Should we provide our own frontend? Or should we focus on content and an excelle
 * elastic search and Kibana frontend are running
 * database schema/models need to be implemented
 * API needs to be implemented
+
+## Categories
+* Our categories are nearing completion but in the long run we should send out the document describing them to other entities collecting data about many projects for reference
+* Maybe Oli can provide a starting list of contacts
