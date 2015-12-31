@@ -58,7 +58,7 @@
 * socialprohub
 * Finn
 * TU students
-* prosper community
+* [Prosper Community](http://prosper.community/) ([RefugeeProjects.com](http://refugeeprojects.com/))
 * social collective
 * refugee hackathon (Markus)
 * UI/UX designer (Markus' network)
